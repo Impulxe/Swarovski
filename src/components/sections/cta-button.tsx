@@ -10,7 +10,7 @@ import { Star } from 'lucide-react';
  * including a shimmering hover effect, star icons, and a pulsing bottom glow.
  */
 export default function CTAButton() {
-  const url = "https://linkthem.net/?offer_id=2442&aff_id=178160";
+  const url = "https://linkthem.net/?offer_id=4834&aff_id=178160";
 
   const handleClick = (e: React.MouseEvent) => {
     // For Orchids preview environment
@@ -26,7 +26,7 @@ export default function CTAButton() {
         target="_blank"
         rel="noopener noreferrer"
         onClick={handleClick}
-        className="group relative w-[220px] sm:w-full h-[42px] sm:h-[54px] bg-[#f96302] hover:bg-[#f96302] text-white rounded-full flex items-center justify-center gap-2 shadow-[0_4px_15px_rgba(0,36,204,0.3)] transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden no-underline"
+        className="group relative w-[220px] sm:w-full h-[42px] sm:h-[54px] bg-[#292a60] hover:bg-[#292a60] text-white rounded-full flex items-center justify-center gap-2 shadow-[0_4px_15px_rgba(0,36,204,0.3)] transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden no-underline"
       >
         {/* Shine Animation Overlay */}
         <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent -left-full group-hover:animate-shine pointer-events-none" />
@@ -48,7 +48,7 @@ export default function CTAButton() {
         </div>
       </a>
 
-      <p className="mt-3 text-[#f96302]/60 text-[10px] sm:text-[11px] font-bold tracking-tight text-center italic">
+      <p className="mt-3 text-[#292a60]/60 text-[10px] sm:text-[11px] font-bold tracking-tight text-center italic">
         (Instant approval - No purchase required)
       </p>
 

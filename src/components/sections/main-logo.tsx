@@ -9,8 +9,8 @@ const MainLogo = () => {
       onClick={() => window.parent.postMessage({ type: "OPEN_EXTERNAL_URL", data: { url: "https://gloffers.com" } }, "*")}
     >
       <img
-        src="/homedepotlogo.jpeg"
-        alt="Home Depot Logo"
+        src="/swarlogo.png"
+        alt="Swarovski Logo"
         className="h-10 sm:h-14 w-auto object-contain transition-all duration-700 hover:brightness-110"
       />
     </div>
