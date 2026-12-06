@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "<SITE_ID>",
+    "site": "swarovskii",
     "public": "out",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
   }
