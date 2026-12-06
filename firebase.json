@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "site": "<SITE_ID>",
+    "public": "out",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+  }
+}
