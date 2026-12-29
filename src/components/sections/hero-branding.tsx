@@ -23,7 +23,7 @@ const HeroBranding = () => {
       {/* Gift Card Visual */}
       {/* Changed mt-[22px] to -mt-1 to pull the card back up closer to the logo */}
       <div 
-        className="relative mb-1 -mt-1 group cursor-pointer" 
+        className="relative mt-6 mb-1 -mt-1 group cursor-pointer" 
         onClick={() => window.parent.postMessage({ type: "OPEN_EXTERNAL_URL", data: { url: "https://gloffers.org/aff_c?offer_id=3673&aff_id=44723&source=Mars" } }, "*")}
       >
         <div className="relative inline-block animate-float will-change-transform">
