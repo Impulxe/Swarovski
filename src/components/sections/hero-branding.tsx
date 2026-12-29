@@ -17,26 +17,7 @@ const HeroBranding = () => {
         className="mb-0 overflow-hidden relative cursor-pointer"
         onClick={() => window.parent.postMessage({ type: "OPEN_EXTERNAL_URL", data: { url: "https://giftclick.org/aff_c?offer_id=1765&aff_id=44723&source=Dunk" } }, "*")}
       >
-        <div className="flex animate-marquee whitespace-nowrap min-w-full will-change-transform">
-          {[...Array(10)].map((_, i) => (
-            <div key={i} className="flex items-center mx-4">
-              <img 
-                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/b844d676-9381-45a7-bbb3-4072f33b2a59/marshalls-removebg-preview-1769277551771.png?width=8000&height=8000&resize=contain" 
-                alt="Marshalls Logo" 
-                className="h-8 sm:h-10 w-auto object-contain"
-              />
-            </div>
-          ))}
-          {[...Array(10)].map((_, i) => (
-            <div key={`dup-${i}`} className="flex items-center mx-4">
-              <img 
-                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/b844d676-9381-45a7-bbb3-4072f33b2a59/marshalls-removebg-preview-1769277551771.png?width=8000&height=8000&resize=contain" 
-                alt="Marshalls Logo" 
-                className="h-8 sm:h-10 w-auto object-contain"
-              />
-            </div>
-          ))}
-        </div>
+       
       </div>
 
       {/* Gift Card Visual */}
